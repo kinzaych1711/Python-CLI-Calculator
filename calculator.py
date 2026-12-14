@@ -1,4 +1,5 @@
 
+
 import math
 
 print("===== PYTHON CLI CALCULATOR =====")
@@ -13,7 +14,8 @@ while True:
     print("5. Floor Division (//)")
     print("6. Remainder (%)")
     print("7. Exponentiation (**)")
-    print("8. Exit")
+    print("8. Square Root (√)")
+    print("9. Exit")
 
     choice = input("\nEnter your choice (1-9): ").strip()
 
@@ -27,17 +29,34 @@ while True:
 
     try:
         num1 = float(input("Enter first number: "))
+
+        if not math.isfinite(num1):
+            print("Error: Please enter a valid number.")
+            continue
+
+        # Square Root Operation
+        if choice == "8":
+
+            if num1 >= 0:
+                result = math.sqrt(num1)
+                print("Square Root:", result)
+            else:
+                print("Error: Cannot calculate square root of a negative number.")
+
+            continue
+
         num2 = float(input("Enter second number: "))
 
-        if not math.isfinite(num1) or not math.isfinite(num2):
-            print("Error: Please enter valid finite numbers.")
+        if not math.isfinite(num2):
+            print("Error: Please enter a valid number.")
             continue
 
     except ValueError:
         print("Error: Please enter numeric values only!")
         continue
 
-    if (choice == "4" or choice == "5" or choice == "6" or choice == "8") and num2 == 0:
+    # Division by zero validation
+    if (choice == "4" or choice == "5" or choice == "6") and num2 == 0:
         print("Error: Cannot divide by zero!")
         continue
 
@@ -62,7 +81,5 @@ while True:
     elif choice == "7":
         result = num1 ** num2
 
-    elif choice == "8":
-            result = num1 ** num2    
-
     print("Result:", result)
+
