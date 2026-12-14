@@ -27,7 +27,7 @@ A menu-driven calculator developed using Python. It performs seven arithmetic op
 4. Run the following command:
 
 ```bash
-python calculator.py
+py calculator.py
 ```
 
 ## Author
