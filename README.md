@@ -46,9 +46,9 @@ python3 calculator.py
 
 ## Implementation Logic
 
-- Comparisons: Used to compare menu choices and validate numeric conditions.
-- Boolean Operators: Used to combine conditions during input validation.
-- If/Elif/Else: Used to select menu options and perform arithmetic operations.
+- Comparison Operators: Used == to check the exit choice and zero division, and >= to validate non-negative numbers for square root.
+- Boolean Operators: Used 'or' and 'and' to combine conditions during division-by-zero validation.
+- If/Elif/Else: Used to handle conditions, select arithmetic operations, and validate square root input.
 
 ## Dependencies
 No external Python libraries are required.
