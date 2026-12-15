@@ -22,16 +22,36 @@ A menu-driven calculator developed using Python. It performs eight arithmetic op
 - Python 3
 - VS Code
 
+
+## Requirements / Prerequisites
+- Python 3.x installed
+- VS Code (optional)
+- No external dependencies required.
+
 ## How to Run
 
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run the following command:
+### 1. Clone the Repository
+git clone https://github.com/kinzaych1711/Python-CLI-Calculator.git
 
-```bash
+### 2. Open Project Directory
+cd Python-CLI-Calculator
+
+### 3. Run the Calculator
+
+Windows:
 py calculator.py
-```
+
+Linux / macOS:
+python3 calculator.py
+
+## Implementation Logic
+
+- Comparisons: Used to compare menu choices and validate numeric conditions.
+- Boolean Operators: Used to combine conditions during input validation.
+- If/Elif/Else: Used to select menu options and perform arithmetic operations.
+
+## Dependencies
+No external Python libraries are required.
 
 ## Menu Options
 
