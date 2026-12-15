@@ -1,7 +1,7 @@
 # Python CLI Calculator
 
 ## Project Description
-A menu-driven calculator developed using Python. It performs seven arithmetic operations along with a square root operation and handles invalid inputs safely.
+A menu-driven calculator developed using Python. It performs eight arithmetic operations along with a square root operation and handles invalid inputs safely.
 
 ## Features
 - Addition
